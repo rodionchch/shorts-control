@@ -1,6 +1,6 @@
-<img src="icon128.png" alt="" width="80" align="right">
-
 # Shorts Control
+
+<img src="icon128.png" alt="" width="80" height="80" align="right">
 
 A Chrome extension that automatically advances to the next YouTube Short when the current one finishes. The toolbar popup lets you toggle auto-scroll, change playback speed, and control the current Short.
 
